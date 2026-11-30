@@ -58,9 +58,14 @@ The combined scenario implies a hypothetical improvement of $124,880 compared wi
 - Revenue minus advertising spend is not net business profit; other operating costs are not included.
 - The analysis identifies associations, not causal effects. The scenario sizes differ and do not establish which intervention is most cost-effective.
 
-## Data Source
+## Data Source & License
 
-Shopping Mall Paid Search Campaign Dataset (Kaggle). The original dataset link and redistribution permissions should be verified before publishing the source data or files containing it.
+Dataset: [Shopping Mall Paid Search Campaign Dataset](https://www.kaggle.com/datasets/marceaxl82/shopping-mall-paid-search-campaign-dataset)
+
+Source: Kaggle
+
+License: [CC0 1.0 Universal (Public Domain)](https://creativecommons.org/publicdomain/zero/1.0/)
+
 
 ## Project Note
 
