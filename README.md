@@ -6,11 +6,11 @@ This portfolio project analyzes paid search advertising performance to identify 
 
 ## Power BI Dashboard
 
-![Power BI Dashboard](dashboard.png.png)
+![Power BI Dashboard](dashboard.png)
 
 ## Budget Optimization Simulation
 
-![Budget Simulation](simulation.png.png)
+![Budget Simulation](simulation.png)
 
 ## Tools and Methods
 
