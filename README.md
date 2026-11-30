@@ -70,3 +70,11 @@ License: [CC0 1.0 Universal (Public Domain)](https://creativecommons.org/publicd
 ## Project Note
 
 This is a learning and portfolio project developed with AI-assisted guidance and iterative hands-on implementation in Excel, SQL, and Power BI.
+
+## Power BI Dashboard
+
+![Power BI Dashboard](dashboard.png)
+
+## Budget Optimization Simulation
+
+![Budget Simulation](simulation.png)
