@@ -4,6 +4,14 @@
 
 This portfolio project analyzes paid search advertising performance to identify inefficient spending and explore opportunities to improve return on ad spend (ROAS). The dataset covers five months (July–November) and 40 ad groups.
 
+## Power BI Dashboard
+
+![Power BI Dashboard](dashboard.png.png)
+
+## Budget Optimization Simulation
+
+![Budget Simulation](simulation.png.png)
+
 ## Tools and Methods
 
 - **Excel:** Data preparation, PivotTables, KPI calculations, and what-if analysis.
@@ -71,10 +79,4 @@ License: [CC0 1.0 Universal (Public Domain)](https://creativecommons.org/publicd
 
 This is a learning and portfolio project developed with AI-assisted guidance and iterative hands-on implementation in Excel, SQL, and Power BI.
 
-## Power BI Dashboard
 
-![Power BI Dashboard](dashboard.png.png)
-
-## Budget Optimization Simulation
-
-![Budget Simulation](simulation.png.png)
