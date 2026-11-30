@@ -73,8 +73,8 @@ This is a learning and portfolio project developed with AI-assisted guidance and
 
 ## Power BI Dashboard
 
-![Power BI Dashboard](dashboard.png)
+![Power BI Dashboard](dashboard.png.png)
 
 ## Budget Optimization Simulation
 
-![Budget Simulation](simulation.png)
+![Budget Simulation](simulation.png.png)
